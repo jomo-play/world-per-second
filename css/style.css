@@ -1,0 +1,174 @@
+:root {
+  --bg: #f6f7fb;
+  --card: #ffffff;
+  --text: #111827;
+  --muted: #6b7280;
+  --line: #e5e7eb;
+  --accent: #2563eb;
+  --accent-soft: #dbeafe;
+  --japan: #dc2626;
+  --hero-bg: #0f172a;
+  --hero-text: #f8fafc;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0b1120;
+    --card: #131c2e;
+    --text: #e5e7eb;
+    --muted: #94a3b8;
+    --line: #1f2a40;
+    --accent: #60a5fa;
+    --accent-soft: #1e3a5f;
+    --japan: #f87171;
+    --hero-bg: #020617;
+  }
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Hiragino Sans", "Noto Sans JP", "Yu Gothic UI", sans-serif;
+  line-height: 1.5;
+}
+a { color: var(--accent); }
+
+.hero {
+  background: var(--hero-bg);
+  color: var(--hero-text);
+  text-align: center;
+  padding: 24px 16px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 2;
+}
+.hero p { margin: 0; }
+.hero-kicker { font-size: 14px; opacity: .8; }
+.hero-time {
+  font-size: 34px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: .02em;
+}
+.hero-sub { font-size: 14px; opacity: .8; }
+
+.tabs {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 12px 16px;
+  scrollbar-width: none;
+  max-width: 720px;
+  margin: 0 auto;
+}
+.tabs::-webkit-scrollbar { display: none; }
+.tab {
+  flex: 0 0 auto;
+  border: 1px solid var(--line);
+  background: var(--card);
+  color: var(--text);
+  border-radius: 999px;
+  padding: 8px 16px;
+  font-size: 14px;
+  cursor: pointer;
+  min-height: 40px;
+}
+.tab[aria-selected="true"] {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+  font-weight: 700;
+}
+
+main { max-width: 720px; margin: 0 auto; padding: 0 16px; }
+
+.cards { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+@media (min-width: 640px) { .cards { grid-template-columns: 1fr 1fr; } }
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 12px 14px 10px;
+  min-width: 0;
+}
+.card-head { display: flex; align-items: center; gap: 6px; font-size: 14px; }
+.scope {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 1px 6px;
+  border-radius: 4px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  flex: 0 0 auto;
+}
+.scope.jp { background: transparent; border: 1px solid var(--japan); color: var(--japan); }
+.label { font-weight: 600; overflow-wrap: anywhere; }
+.value {
+  margin: 4px 0 0;
+  font-size: 28px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+.value .unit { font-size: 15px; font-weight: 600; margin-left: 4px; color: var(--muted); }
+.meta { margin: 2px 0 0; font-size: 12px; color: var(--muted); }
+.next {
+  height: 3px;
+  background: var(--line);
+  border-radius: 2px;
+  margin-top: 6px;
+  overflow: hidden;
+}
+.next span { display: block; height: 100%; width: 0; background: var(--accent); }
+
+.ad-slot {
+  min-height: 100px;
+  margin: 20px 0;
+  border: 1px dashed var(--line);
+  border-radius: 8px;
+}
+
+.share { text-align: center; margin: 8px 0 24px; }
+.share-btn {
+  width: 100%;
+  max-width: 360px;
+  min-height: 48px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--text);
+  color: var(--bg);
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.share-note { font-size: 12px; color: var(--muted); margin: 6px 0 0; }
+
+.footer {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 16px 16px 40px;
+  font-size: 12px;
+  color: var(--muted);
+  text-align: center;
+}
+
+/* 出典ページ */
+.page { max-width: 760px; margin: 0 auto; padding: 20px 16px 48px; }
+.page h1 { font-size: 22px; margin: 0 0 8px; }
+.page .lead { font-size: 14px; color: var(--muted); }
+.src {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 12px 14px;
+  margin: 10px 0;
+  font-size: 13px;
+}
+.src h2 { font-size: 15px; margin: 0 0 6px; }
+.src dl { margin: 0; display: grid; grid-template-columns: 5.5em 1fr; gap: 2px 8px; }
+.src dt { color: var(--muted); }
+.src dd { margin: 0; overflow-wrap: anywhere; }

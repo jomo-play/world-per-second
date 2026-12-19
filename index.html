@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>世界の1秒カウンター|1秒に何人生まれ何人死ぬ?日本は何秒に1人?をリアルタイム表示</title>
+  <meta name="description" content="世界で1秒に何人生まれ、何人亡くなる? 日本では何秒に1人生まれる? 雷・切られた木・メールの数も、公的統計(国連・厚生労働省など)の年間値を秒割りして、ページを開いてからの件数をリアルタイムで数えます。">
+<link rel="canonical" href="https://jomo-play.github.io/world-per-second/">
+<meta property="og:url" content="https://jomo-play.github.io/world-per-second/">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:site_name" content="jomo-play">
+<meta property="og:image" content="https://jomo-play.github.io/world-per-second/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://jomo-play.github.io/world-per-second/og.png">
+  <meta name="theme-color" content="#0f172a">
+  <meta property="og:title" content="世界の1秒カウンター|1秒に何人生まれ何人死ぬ?日本は何秒に1人?">
+  <meta property="og:description" content="あなたがこのページを開いてから、世界で起きたことを数えます。">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="hero">
+    <p class="hero-kicker">あなたがこのページを開いてから</p>
+    <p class="hero-time"><span id="elapsed">0秒</span></p>
+    <p class="hero-sub">その間に、世界では…</p>
+  </header>
+
+  <nav class="tabs" id="tabs" role="tablist" aria-label="カテゴリ"></nav>
+
+  <main>
+    <ul class="cards" id="cards" aria-live="off"></ul>
+
+    <div class="ad-slot" aria-hidden="true"><!-- 広告枠(未使用・場所だけ確保) --></div>
+
+    <section class="share">
+      <button type="button" class="share-btn" id="shareBtn">この結果をXで共有</button>
+      <p class="share-note">共有されるのは文字だけです(画像なし)。</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>数字は公的機関・論文・調査会社の年間値(メールは予測値)を<br>「1年 = 365日 = 31,536,000秒」で割った平均の速さです。<br>実際の出来事をリアルタイムで受け取っているわけではありません。</p>
+    <p><a href="sources.html">データの出典を見る</a></p>
+  <p style="text-align:center;font-size:.85rem;margin:16px 0;opacity:.8">ほかのサイト → <a href="https://jomo-play.github.io/">jomo-play.github.io</a></p>
+</footer>
+
+  <script src="data/items.js"></script>
+  <script src="js/app.js"></script>
+<script data-goatcounter="https://jomo-play.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
