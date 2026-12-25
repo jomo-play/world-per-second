@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>世界の1秒カウンター|1秒に何人生まれ何人死ぬ?日本は何秒に1人?をリアルタイム表示</title>
-  <meta name="description" content="世界で1秒に何人生まれ、何人亡くなる? 日本では何秒に1人生まれる? 雷・切られた木・メールの数も、公的統計(国連・厚生労働省など)の年間値を秒割りして、ページを開いてからの件数をリアルタイムで数えます。">
+  <title>世界で1秒に何人生まれて何人死ぬ? 日本は何秒に1人?</title>
+  <meta name="description" content="世界では1秒に約4.2人が生まれ、約2人が亡くなります。日本では約47秒に1人生まれ、約20秒に1人が亡くなります。雷・切られた木・メールの数も、公的統計(国連・厚生労働省など)の年間値を秒割りして、ページを開いてからの件数をリアルタイムで数えます。">
 <link rel="canonical" href="https://jomo-play.github.io/world-per-second/">
 <meta property="og:url" content="https://jomo-play.github.io/world-per-second/">
 <meta property="og:locale" content="ja_JP">
@@ -15,7 +15,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://jomo-play.github.io/world-per-second/og.png">
   <meta name="theme-color" content="#0f172a">
-  <meta property="og:title" content="世界の1秒カウンター|1秒に何人生まれ何人死ぬ?日本は何秒に1人?">
+  <meta property="og:title" content="世界で1秒に何人生まれて何人死ぬ? 日本は何秒に1人?">
   <meta property="og:description" content="あなたがこのページを開いてから、世界で起きたことを数えます。">
   <meta property="og:type" content="website">
   <link rel="stylesheet" href="css/style.css">
@@ -26,6 +26,16 @@
     <p class="hero-time"><span id="elapsed">0秒</span></p>
     <p class="hero-sub">その間に、世界では…</p>
   </header>
+
+  <section class="answer">
+    <h1>世界で1秒に何人生まれて何人死ぬ? 日本は何秒に1人?</h1>
+    <ul>
+      <li>世界: 1秒に<b>約4.2人</b>が生まれ、<b>約2人</b>が亡くなっています。</li>
+      <li>日本: <b>約47秒に1人</b>が生まれ、<b>約20秒に1人</b>が亡くなっています。</li>
+    </ul>
+    <p id="newYear" hidden>2027年の最初の1秒にも、世界では平均の速さで約4人が生まれた計算です。</p>
+    <p class="answer-src">1年の人数を31,536,000秒で割った平均です。世界=国連の推計(2023年)、日本=厚生労働省の人口動態統計(2025年・概数)。<a href="sources.html">出典</a></p>
+  </section>
 
   <nav class="tabs" id="tabs" role="tablist" aria-label="カテゴリ"></nav>
 
@@ -46,6 +56,7 @@
   <p style="text-align:center;font-size:.85rem;margin:16px 0;opacity:.8">ほかのサイト → <a href="https://jomo-play.github.io/">jomo-play.github.io</a></p>
 </footer>
 
+  <script>(function(){var d=new Date();if(d.getFullYear()===2027&&d.getMonth()===0&&d.getDate()<=7)document.getElementById("newYear").hidden=false;})();</script>
   <script src="data/items.js"></script>
   <script src="js/app.js"></script>
 <script data-goatcounter="https://jomo-play.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>

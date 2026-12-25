@@ -172,3 +172,11 @@ main { max-width: 720px; margin: 0 auto; padding: 0 16px; }
 .src dl { margin: 0; display: grid; grid-template-columns: 5.5em 1fr; gap: 2px 8px; }
 .src dt { color: var(--muted); }
 .src dd { margin: 0; overflow-wrap: anywhere; }
+
+/* 答えを先に(12-26 SR-072) */
+.answer { max-width: 720px; margin: 16px auto 0; padding: 0 16px; }
+.answer h1 { font-size: 19px; line-height: 1.45; margin: 0 0 8px; }
+.answer ul { margin: 0; padding-left: 1.2em; line-height: 1.8; }
+.answer p { margin: 8px 0 0; }
+.answer-src { font-size: 12px; color: var(--muted); }
+.answer-src a { color: var(--accent); }
